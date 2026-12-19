@@ -13434,7 +13434,7 @@ class _MochiWatchTogetherModalState extends State<_MochiWatchTogetherModal> {
                           child: Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
-                              Text('Watch Together', style: TextStyle(color: Colors.white, fontSize: 16.5, fontWeight: FontWeight.w800)),
+                              const Text('Watch Together', style: TextStyle(color: Colors.white, fontSize: 16.5, fontWeight: FontWeight.w800)),
                               Text('● Local player · ${_partnerLabel()}', style: const TextStyle(color: Color(0xFFA7F3D0), fontSize: 11.4, fontWeight: FontWeight.w600)),
                             ],
                           ),
